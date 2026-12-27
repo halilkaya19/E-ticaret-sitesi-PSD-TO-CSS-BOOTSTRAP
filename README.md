@@ -1,15 +1,24 @@
-## FREELANCE MÜŞTERİM İÇİN SÜT SATIŞ E-TİCARET  SİTESİNİN PSD TASARIMI VE HTML DÖKÜMÜ & YAZILIMI
+# E-Ticaret Sitesi (PSD to CSS / Bootstrap)
 
-- PHOTOSHOP PSD TASARIMI YAPILDI
-- BOOTSTRAP ALTYAPISI KULLANILARAK HTML DÖKÜMÜ YAPILDI
-- PHP Kullanılarak Yönetim Paneli geliştirildi sitenin tüm alanları Yönetilebilir oldu...
+Bu proje, bir e-ticaret web sitesi tasarımının (PSD) **HTML5**, **CSS3** ve **Bootstrap** kullanılarak modern, responsive (mobil uyumlu) bir web arayüzüne dönüştürülmesi (PSD to HTML/CSS) amacıyla geliştirilmiştir.
+
 (Arayüz / Tasarım / Panel)<br>
 <img src="https://i.hizliresim.com/cveezzt.png" width="60%"><br>
 
+## 🚀 Özellikler
 
-## Kullanılan Teknolojiler
-Bootstrap / Javascript / Php 
+- **Responsive (Mobil Uyumlu) Tasarım:** Masaüstü, tablet ve mobil cihazlarla tam uyumlu grid yapısı.
+- **Modern Arayüz:** Temiz ve kullanıcı dostu e-ticaret vitrini tasarımı.
+- **Temiz Kod Yapısı:** Semantik HTML5 etiketleri ve düzenli CSS/Bootstrap sınıfları.
+- **Hızlı ve Hafif:** Gereksiz kütüphanelerden arındırılmış, hızlı yüklenen ön yüz (front-end) mimarisi.
 
-## License Hakkı
+## 🛠️ Kullanılan Teknolojiler
 
-Tüm Lisans Hakları halil ibrahim kaya'a aittir müsteriye özel yapılmıştır Kesinlikle izinsiz kullanılamaz [MIT license](https://atakmedya.org/licenses/MIT).
+- **HTML5**
+- **CSS3**
+- **Bootstrap**
+
+
+
+
+
