@@ -1,4 +1,4 @@
-# E-Ticaret Sitesi (PSD to CSS / Bootstrap)
+# Freelance E-Ticaret Sitesi  (PSD to CSS / Bootstrap)
 
 Bu proje, bir e-ticaret web sitesi tasarımınını Freelance olarak müsteriye (PSD) **HTML5**, **CSS3** ve **Bootstrap** kullanılarak modern, responsive (mobil uyumlu) bir web arayüzüne dönüştürülmesi (PSD to HTML/CSS) amacıyla geliştirilmiştir.
 
